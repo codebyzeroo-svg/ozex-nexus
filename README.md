@@ -1,33 +1,116 @@
-# OZEX NEXUS
+# 🚀 OZEX NEXUS
 
 <p align="center">
   <strong>An Interactive Digital Companion</strong>
 </p>
 
-OZEX NEXUS is an ESP32-based interactive device designed to combine expressive animations, standalone functionality, and computer connectivity in one compact system.
+<p align="center">
+  <i>More than a device. A digital personality.</i>
+</p>
 
-Built around the ESP32-S3 platform, OZEX NEXUS aims to create a unique interactive experience through its animated personality and modular architecture.
+<p align="center">
+  <img src="IMG_3654.jpeg" width="700" alt="OZEX NEXUS Main Interface">
+</p>
 
-## Features
+---
 
-- **OZEX FACE:** Animated eyes, expressions, and visual effects.
-- **Standalone Mode:** Operates independently.
-- **PC Connectivity:** Connects to a computer through a dedicated Python bridge.
-- **Bluetooth:** Wireless connectivity.
-- **Modular Architecture:** Designed for expandable functionality.
-- **Interactive Display:** 480×480 touchscreen interface.
+## 🌌 Overview
 
-## Hardware
+**OZEX NEXUS** is an ESP32-based interactive digital companion designed to combine expressive animations, standalone functionality, wireless connectivity, and computer integration in one compact system.
 
-- ESP32-S3
-- ESP32-4848S040C-I
-- 480×480 Display
-- 16MB Flash
-- 8MB PSRAM
-- Wi-Fi
-- Bluetooth Low Energy (BLE)
+Built around the ESP32-S3 platform, OZEX NEXUS aims to create a unique interactive experience through its animated personality, responsive interface, and modular architecture.
 
-## Project Structure
+The project combines embedded firmware with a Python-based PC bridge to create an expandable interactive ecosystem.
+
+## 📸 Project Gallery
+
+### OZEX NEXUS — Main Interface
+
+The main interface introduces OZEX's animated personality, expressive eyes, connection status, and interactive control buttons.
+
+<p align="center">
+  <img src="IMG_3654.jpeg" width="650" alt="OZEX NEXUS Main Interface">
+</p>
+
+### OZEX NEXUS — Additional Interface
+
+<p align="center">
+  <img src="IMG_3655.jpeg" width="650" alt="OZEX NEXUS Additional View">
+</p>
+
+---
+
+## ✨ Features
+
+### 🤖 OZEX FACE
+- Animated eyes.
+- Expressive facial animations.
+- Visual effects.
+- Interactive digital personality.
+
+### 🖥️ Standalone Operation
+- Independent device operation.
+- Dedicated touchscreen interface.
+- Local device functionality.
+
+### 🔗 PC Connectivity
+- Python-based PC bridge.
+- Computer-to-device communication.
+- Expandable integration architecture.
+
+### 📡 Wireless Connectivity
+- Wi-Fi connectivity.
+- Bluetooth Low Energy (BLE).
+- Wireless communication capabilities.
+
+### 🎮 Interactive Interface
+
+The interface includes dedicated sections:
+
+- **WiFi:** Wireless connectivity controls.
+- **Chat:** Interactive communication interface.
+- **Space:** Dedicated interface section.
+- **More:** Additional device functionality.
+
+---
+
+## 🔧 Hardware Specifications
+
+| Component | Specification |
+|---|---|
+| Main Controller | ESP32-S3 |
+| Board | ESP32-4848S040C-I |
+| Display | 480 × 480 |
+| Flash | 16MB |
+| PSRAM | 8MB |
+| Wireless | Wi-Fi |
+| Bluetooth | BLE |
+
+---
+
+## 🏗️ Project Architecture
+
+OZEX NEXUS consists of two primary software components.
+
+### 1. Device Firmware
+
+The firmware handles:
+
+- ESP32 hardware functionality.
+- Display management.
+- Animated expressions.
+- User interface.
+- Device-side communication.
+
+### 2. PC Bridge
+
+The Python bridge provides a communication layer between the ESP32 device and a computer.
+
+It is designed to support future PC integration and additional functionality.
+
+---
+
+## 📁 Project Structure
 
 ```text
 ozex-nexus/
@@ -40,40 +123,102 @@ ozex-nexus/
 ├── pc-bridge/
 │   └── bridge_server.py
 │
+├── IMG_3654.jpeg
+├── IMG_3655.jpeg
+│
 ├── .gitignore
 └── README.md
 ```
 
-## Architecture
+---
 
-OZEX NEXUS consists of two main components:
+## 🚀 Getting Started
 
-**1. Device Firmware**
+### Requirements
 
-Handles the ESP32 hardware, display, animations, and device-side functionality.
+- ESP32-S3 development board.
+- Compatible 480×480 display.
+- Arduino IDE.
+- Python 3.
+- USB connection for firmware installation.
 
-**2. PC Bridge**
+### Firmware Setup
 
-A Python-based companion component designed to connect the device with a computer.
+1. Clone or download this repository.
+2. Open the firmware project.
+3. Configure the required hardware settings.
+4. Configure your private credentials using the provided example.
+5. Select the correct ESP32-S3 board.
+6. Compile and upload the firmware.
 
-## Vision
+### PC Bridge Setup
 
-The goal of OZEX NEXUS is to build an expandable personal digital companion with its own visual identity, personality, and independent operation.
+Navigate to the `pc-bridge` directory.
 
-## Project Status
+Install the required Python dependencies according to the project's implementation.
 
-Active Development.
+Run the bridge server:
 
-## Security
+```bash
+python bridge_server.py
+```
 
-- Never publish personal credentials or API keys.
+---
+
+## 🔐 Security
+
+Security is an important part of OZEX NEXUS.
+
+- Never publish Wi-Fi passwords.
+- Never commit API keys or private credentials.
 - Keep private configuration files out of version control.
 - Use `secrets.h.example` as a configuration template.
 
-## Developer
+---
 
-ZEROX
+## 🔮 Future Vision
 
-## License
+OZEX NEXUS is designed with expandability in mind.
+
+Future development may include:
+
+- More expressive animations.
+- Advanced voice interaction.
+- Expanded Bluetooth functionality.
+- Additional PC integration.
+- New interactive applications.
+- More modular hardware and software capabilities.
+
+---
+
+## 📊 Project Status
+
+**Status:** Active Development
+
+OZEX NEXUS is an evolving project. Features and architecture may change as development continues.
+
+---
+
+## 👨‍💻 Developer
+
+**ZEROX**
+
+GitHub: https://github.com/codebyzeroo-svg
+
+Project: [OZEX NEXUS](https://github.com/codebyzeroo-svg/ozex-nexus)
+
+---
+
+## 📜 License
 
 To be determined.
+
+---
+
+<p align="center">
+  <strong>OZEX NEXUS</strong>
+  <br>
+  Built with creativity by ZEROX.
+  <br><br>
+  <i>Give technology a personality.</i>
+</p>
